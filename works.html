@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="我的作品——前端项目、小应用与数据可视化。">
+  <title>我的作品 · 拾光集</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🌿</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">拾</span>
+        拾光集
+      </a>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html">首页</a>
+        <a href="about.html">关于我</a>
+        <a href="articles.html">我的文章</a>
+        <a href="works.html" class="active">我的作品</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" id="themeToggle" aria-label="切换深色模式">
+          <svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+        <button class="icon-btn nav-toggle" id="navToggle" aria-label="打开菜单">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Works</span>
+        <h1>我的作品</h1>
+        <p class="lead">一些认真做过的项目，从灵感到落地的全过程都在里面。</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 24px;">
+      <div class="container">
+        <div class="card-grid">
+          <article class="card reveal">
+            <div class="card-cover">🌤️</div>
+            <div class="card-body">
+              <div class="card-meta"><span class="tag">前端</span></div>
+              <h3><a href="#">天气卡片 Weather Card</a></h3>
+              <p class="excerpt">一个极简天气小组件，根据天气状态切换渐变配色，支持城市搜索与地理位置定位。</p>
+              <div class="card-foot">
+                <span class="tech">HTML · CSS · JS</span>
+                <span>
+                  <a class="read-more" href="#">演示</a>
+                  <a class="read-more" href="#" style="margin-left: 10px;">源码</a>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal reveal-delay-1">
+            <div class="card-cover">📝</div>
+            <div class="card-body">
+              <div class="card-meta"><span class="tag">全栈</span></div>
+              <h3><a href="#">阅读笔记 ReadNote</a></h3>
+              <p class="excerpt">管理读书笔记的小应用，支持划线摘录、标签分类、全文搜索与 Markdown 导出。</p>
+              <div class="card-foot">
+                <span class="tech">Vue · Node.js</span>
+                <span>
+                  <a class="read-more" href="#">演示</a>
+                  <a class="read-more" href="#" style="margin-left: 10px;">源码</a>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal reveal-delay-2">
+            <div class="card-cover">🖋️</div>
+            <div class="card-body">
+              <div class="card-meta"><span class="tag">开源主题</span></div>
+              <h3><a href="#">博客主题 Ink</a></h3>
+              <p class="excerpt">一套为写作而生的极简博客主题，重视排版与阅读体验，深色模式开箱即用。</p>
+              <div class="card-foot">
+                <span class="tech">HTML · CSS</span>
+                <span>
+                  <a class="read-more" href="#">演示</a>
+                  <a class="read-more" href="#" style="margin-left: 10px;">源码</a>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-cover">📊</div>
+            <div class="card-body">
+              <div class="card-meta"><span class="tag">数据可视化</span></div>
+              <h3><a href="#">城市通勤数据可视化</a></h3>
+              <p class="excerpt">用一小时通勤圈的数据，画出每个城市的生活半径，交互式探索通勤时间与房价的关系。</p>
+              <div class="card-foot">
+                <span class="tech">D3.js · ECharts</span>
+                <span>
+                  <a class="read-more" href="#">演示</a>
+                  <a class="read-more" href="#" style="margin-left: 10px;">源码</a>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal reveal-delay-1">
+            <div class="card-cover">⏰</div>
+            <div class="card-body">
+              <div class="card-meta"><span class="tag">效率工具</span></div>
+              <h3><a href="#">番茄钟 Pomo</a></h3>
+              <p class="excerpt">漂亮又专注的番茄钟，支持自定义节奏、白噪音与每日统计，数据保存在本地。</p>
+              <div class="card-foot">
+                <span class="tech">JS · Web Storage</span>
+                <span>
+                  <a class="read-more" href="#">演示</a>
+                  <a class="read-more" href="#" style="margin-left: 10px;">源码</a>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal reveal-delay-2">
+            <div class="card-cover">🧩</div>
+            <div class="card-body">
+              <div class="card-meta"><span class="tag">组件库</span></div>
+              <h3><a href="#">个人组件库 Shard</a></h3>
+              <p class="excerpt">沉淀多年业务经验而成的轻量组件库：按钮、表单、弹窗、主题切换，文档齐全。</p>
+              <div class="card-foot">
+                <span class="tech">TypeScript · Storybook</span>
+                <span>
+                  <a class="read-more" href="#">文档</a>
+                  <a class="read-more" href="#" style="margin-left: 10px;">源码</a>
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta reveal">
+          <h2>有想合作的项目？</h2>
+          <p>无论是一起做点有意思的东西，还是需要一个靠谱的前端伙伴。</p>
+          <a href="mailto:hello@example.com" class="btn btn-primary">联系我</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="copy">© 2026 张士杰 · 拾光集，用纯手工 HTML / CSS / JS 构建。</p>
+      <div class="footer-links">
+        <div class="social-row">
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.77 1.05.77 2.12v3.15c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"></path>
+            </svg>
+          </a>
+          <a href="mailto:hello@example.com" aria-label="邮箱">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <path d="m22 7-10 6L2 7"></path>
+            </svg>
+          </a>
+          <a href="articles.html" aria-label="RSS">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 11a9 9 0 0 1 9 9"></path>
+              <path d="M4 4a16 16 0 0 1 16 16"></path>
+              <circle cx="5" cy="19" r="1.5"></circle>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="回到顶部">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m18 15-6-6-6 6"></path>
+    </svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
